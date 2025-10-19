@@ -1,0 +1,2 @@
+"toto".chars
+"supertest".chars
